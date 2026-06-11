@@ -1,0 +1,6 @@
+{
+  "name": "XAI Insight",
+  "description": "An interactive Explainable AI (XAI) platform with model training, SHAP and LIME interpretations, real-time predictions, and an AI-powered conversational explainer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

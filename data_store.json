@@ -1,0 +1,3642 @@
+{
+  "users": [
+    {
+      "id": "admin-id",
+      "email": "admin@xai-insight.com",
+      "role": "admin",
+      "createdAt": "2026-06-11T04:44:36.719Z"
+    },
+    {
+      "id": "user-id",
+      "email": "user@xai-insight.com",
+      "role": "user",
+      "createdAt": "2026-06-11T04:44:36.723Z"
+    },
+    {
+      "id": "u-62x4l1tcb",
+      "email": "jampanisai49@gmail.com",
+      "role": "user",
+      "createdAt": "2026-06-11T04:52:34.119Z"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "loan-risk-template",
+      "name": "Housing Credit Loan Risk",
+      "description": "Predicts if a credit loan will be approved based on personal financials, credit metrics, and loan size metrics.",
+      "rowCount": 150,
+      "colCount": 6,
+      "columns": [
+        {
+          "name": "Income",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 120,
+          "median": 115,
+          "min": 40,
+          "max": 250
+        },
+        {
+          "name": "CreditScore",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 685,
+          "median": 690,
+          "min": 450,
+          "max": 850
+        },
+        {
+          "name": "DebtToIncomeRatio",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 0.42,
+          "median": 0.4,
+          "min": 0.1,
+          "max": 0.8
+        },
+        {
+          "name": "EmploymentYears",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 7.5,
+          "median": 7,
+          "min": 0,
+          "max": 20
+        },
+        {
+          "name": "LoanAmount",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 280,
+          "median": 260,
+          "min": 60,
+          "max": 620
+        },
+        {
+          "name": "Approved",
+          "type": "categorical",
+          "missingCount": 0,
+          "uniqueValues": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "rawData": [
+        {
+          "id": "c-0",
+          "Income": 249,
+          "CreditScore": 460,
+          "DebtToIncomeRatio": 0.45,
+          "EmploymentYears": 10,
+          "LoanAmount": 462,
+          "Approved": 1
+        },
+        {
+          "id": "c-1",
+          "Income": 48,
+          "CreditScore": 687,
+          "DebtToIncomeRatio": 0.59,
+          "EmploymentYears": 2,
+          "LoanAmount": 129,
+          "Approved": 0
+        },
+        {
+          "id": "c-2",
+          "Income": 79,
+          "CreditScore": 635,
+          "DebtToIncomeRatio": 0.28,
+          "EmploymentYears": 2,
+          "LoanAmount": 185,
+          "Approved": 0
+        },
+        {
+          "id": "c-3",
+          "Income": 165,
+          "CreditScore": 695,
+          "DebtToIncomeRatio": 0.38,
+          "EmploymentYears": 14,
+          "LoanAmount": 507,
+          "Approved": 1
+        },
+        {
+          "id": "c-4",
+          "Income": 133,
+          "CreditScore": 557,
+          "DebtToIncomeRatio": 0.52,
+          "EmploymentYears": 14,
+          "LoanAmount": 450,
+          "Approved": 0
+        },
+        {
+          "id": "c-5",
+          "Income": 46,
+          "CreditScore": 573,
+          "DebtToIncomeRatio": 0.55,
+          "EmploymentYears": 12,
+          "LoanAmount": 90,
+          "Approved": 0
+        },
+        {
+          "id": "c-6",
+          "Income": 151,
+          "CreditScore": 786,
+          "DebtToIncomeRatio": 0.29,
+          "EmploymentYears": 19,
+          "LoanAmount": 477,
+          "Approved": 1
+        },
+        {
+          "id": "c-7",
+          "Income": 69,
+          "CreditScore": 709,
+          "DebtToIncomeRatio": 0.29,
+          "EmploymentYears": 16,
+          "LoanAmount": 224,
+          "Approved": 1
+        },
+        {
+          "id": "c-8",
+          "Income": 110,
+          "CreditScore": 607,
+          "DebtToIncomeRatio": 0.53,
+          "EmploymentYears": 13,
+          "LoanAmount": 251,
+          "Approved": 0
+        },
+        {
+          "id": "c-9",
+          "Income": 183,
+          "CreditScore": 680,
+          "DebtToIncomeRatio": 0.46,
+          "EmploymentYears": 4,
+          "LoanAmount": 576,
+          "Approved": 0
+        },
+        {
+          "id": "c-10",
+          "Income": 147,
+          "CreditScore": 569,
+          "DebtToIncomeRatio": 0.58,
+          "EmploymentYears": 11,
+          "LoanAmount": 301,
+          "Approved": 0
+        },
+        {
+          "id": "c-11",
+          "Income": 176,
+          "CreditScore": 564,
+          "DebtToIncomeRatio": 0.42,
+          "EmploymentYears": 5,
+          "LoanAmount": 496,
+          "Approved": 0
+        },
+        {
+          "id": "c-12",
+          "Income": 183,
+          "CreditScore": 750,
+          "DebtToIncomeRatio": 0.08,
+          "EmploymentYears": 19,
+          "LoanAmount": 540,
+          "Approved": 1
+        },
+        {
+          "id": "c-13",
+          "Income": 105,
+          "CreditScore": 587,
+          "DebtToIncomeRatio": 0.5,
+          "EmploymentYears": 4,
+          "LoanAmount": 358,
+          "Approved": 0
+        },
+        {
+          "id": "c-14",
+          "Income": 209,
+          "CreditScore": 622,
+          "DebtToIncomeRatio": 0.34,
+          "EmploymentYears": 9,
+          "LoanAmount": 532,
+          "Approved": 1
+        },
+        {
+          "id": "c-15",
+          "Income": 196,
+          "CreditScore": 547,
+          "DebtToIncomeRatio": 0.35,
+          "EmploymentYears": 1,
+          "LoanAmount": 451,
+          "Approved": 0
+        },
+        {
+          "id": "c-16",
+          "Income": 163,
+          "CreditScore": 498,
+          "DebtToIncomeRatio": 0.06,
+          "EmploymentYears": 6,
+          "LoanAmount": 342,
+          "Approved": 0
+        },
+        {
+          "id": "c-17",
+          "Income": 109,
+          "CreditScore": 805,
+          "DebtToIncomeRatio": 0.45,
+          "EmploymentYears": 15,
+          "LoanAmount": 332,
+          "Approved": 1
+        },
+        {
+          "id": "c-18",
+          "Income": 221,
+          "CreditScore": 845,
+          "DebtToIncomeRatio": 0.53,
+          "EmploymentYears": 10,
+          "LoanAmount": 771,
+          "Approved": 1
+        },
+        {
+          "id": "c-19",
+          "Income": 135,
+          "CreditScore": 736,
+          "DebtToIncomeRatio": 0.69,
+          "EmploymentYears": 9,
+          "LoanAmount": 315,
+          "Approved": 0
+        },
+        {
+          "id": "c-20",
+          "Income": 57,
+          "CreditScore": 634,
+          "DebtToIncomeRatio": 0.67,
+          "EmploymentYears": 3,
+          "LoanAmount": 188,
+          "Approved": 0
+        },
+        {
+          "id": "c-21",
+          "Income": 71,
+          "CreditScore": 699,
+          "DebtToIncomeRatio": 0.36,
+          "EmploymentYears": 7,
+          "LoanAmount": 244,
+          "Approved": 0
+        },
+        {
+          "id": "c-22",
+          "Income": 125,
+          "CreditScore": 774,
+          "DebtToIncomeRatio": 0.44,
+          "EmploymentYears": 6,
+          "LoanAmount": 397,
+          "Approved": 0
+        },
+        {
+          "id": "c-23",
+          "Income": 142,
+          "CreditScore": 598,
+          "DebtToIncomeRatio": 0.39,
+          "EmploymentYears": 9,
+          "LoanAmount": 218,
+          "Approved": 0
+        },
+        {
+          "id": "c-24",
+          "Income": 214,
+          "CreditScore": 461,
+          "DebtToIncomeRatio": 0.46,
+          "EmploymentYears": 0,
+          "LoanAmount": 394,
+          "Approved": 0
+        },
+        {
+          "id": "c-25",
+          "Income": 205,
+          "CreditScore": 666,
+          "DebtToIncomeRatio": 0.46,
+          "EmploymentYears": 2,
+          "LoanAmount": 411,
+          "Approved": 1
+        },
+        {
+          "id": "c-26",
+          "Income": 77,
+          "CreditScore": 611,
+          "DebtToIncomeRatio": 0.34,
+          "EmploymentYears": 2,
+          "LoanAmount": 177,
+          "Approved": 0
+        },
+        {
+          "id": "c-27",
+          "Income": 238,
+          "CreditScore": 661,
+          "DebtToIncomeRatio": 0.31,
+          "EmploymentYears": 7,
+          "LoanAmount": 576,
+          "Approved": 1
+        },
+        {
+          "id": "c-28",
+          "Income": 51,
+          "CreditScore": 576,
+          "DebtToIncomeRatio": 0.64,
+          "EmploymentYears": 9,
+          "LoanAmount": 97,
+          "Approved": 0
+        },
+        {
+          "id": "c-29",
+          "Income": 44,
+          "CreditScore": 819,
+          "DebtToIncomeRatio": 0.59,
+          "EmploymentYears": 13,
+          "LoanAmount": 86,
+          "Approved": 0
+        },
+        {
+          "id": "c-30",
+          "Income": 223,
+          "CreditScore": 542,
+          "DebtToIncomeRatio": 0.29,
+          "EmploymentYears": 2,
+          "LoanAmount": 615,
+          "Approved": 0
+        },
+        {
+          "id": "c-31",
+          "Income": 126,
+          "CreditScore": 599,
+          "DebtToIncomeRatio": 0.63,
+          "EmploymentYears": 13,
+          "LoanAmount": 391,
+          "Approved": 0
+        },
+        {
+          "id": "c-32",
+          "Income": 74,
+          "CreditScore": 567,
+          "DebtToIncomeRatio": 0.31,
+          "EmploymentYears": 8,
+          "LoanAmount": 194,
+          "Approved": 0
+        },
+        {
+          "id": "c-33",
+          "Income": 148,
+          "CreditScore": 802,
+          "DebtToIncomeRatio": 0.32,
+          "EmploymentYears": 19,
+          "LoanAmount": 251,
+          "Approved": 1
+        },
+        {
+          "id": "c-34",
+          "Income": 207,
+          "CreditScore": 551,
+          "DebtToIncomeRatio": 0.09,
+          "EmploymentYears": 7,
+          "LoanAmount": 636,
+          "Approved": 1
+        },
+        {
+          "id": "c-35",
+          "Income": 185,
+          "CreditScore": 813,
+          "DebtToIncomeRatio": 0.13,
+          "EmploymentYears": 11,
+          "LoanAmount": 298,
+          "Approved": 1
+        },
+        {
+          "id": "c-36",
+          "Income": 213,
+          "CreditScore": 605,
+          "DebtToIncomeRatio": 0.3,
+          "EmploymentYears": 1,
+          "LoanAmount": 545,
+          "Approved": 0
+        },
+        {
+          "id": "c-37",
+          "Income": 172,
+          "CreditScore": 649,
+          "DebtToIncomeRatio": 0.53,
+          "EmploymentYears": 14,
+          "LoanAmount": 304,
+          "Approved": 1
+        },
+        {
+          "id": "c-38",
+          "Income": 56,
+          "CreditScore": 625,
+          "DebtToIncomeRatio": 0.74,
+          "EmploymentYears": 11,
+          "LoanAmount": 130,
+          "Approved": 0
+        },
+        {
+          "id": "c-39",
+          "Income": 158,
+          "CreditScore": 620,
+          "DebtToIncomeRatio": 0.26,
+          "EmploymentYears": 14,
+          "LoanAmount": 443,
+          "Approved": 1
+        },
+        {
+          "id": "c-40",
+          "Income": 49,
+          "CreditScore": 493,
+          "DebtToIncomeRatio": 0.33,
+          "EmploymentYears": 14,
+          "LoanAmount": 150,
+          "Approved": 0
+        },
+        {
+          "id": "c-41",
+          "Income": 183,
+          "CreditScore": 565,
+          "DebtToIncomeRatio": 0.37,
+          "EmploymentYears": 2,
+          "LoanAmount": 308,
+          "Approved": 0
+        },
+        {
+          "id": "c-42",
+          "Income": 249,
+          "CreditScore": 713,
+          "DebtToIncomeRatio": 0.21,
+          "EmploymentYears": 13,
+          "LoanAmount": 541,
+          "Approved": 1
+        },
+        {
+          "id": "c-43",
+          "Income": 164,
+          "CreditScore": 652,
+          "DebtToIncomeRatio": 0.12,
+          "EmploymentYears": 8,
+          "LoanAmount": 551,
+          "Approved": 1
+        },
+        {
+          "id": "c-44",
+          "Income": 210,
+          "CreditScore": 644,
+          "DebtToIncomeRatio": 0.17,
+          "EmploymentYears": 14,
+          "LoanAmount": 489,
+          "Approved": 1
+        },
+        {
+          "id": "c-45",
+          "Income": 235,
+          "CreditScore": 778,
+          "DebtToIncomeRatio": 0.39,
+          "EmploymentYears": 20,
+          "LoanAmount": 482,
+          "Approved": 1
+        },
+        {
+          "id": "c-46",
+          "Income": 58,
+          "CreditScore": 648,
+          "DebtToIncomeRatio": 0.39,
+          "EmploymentYears": 3,
+          "LoanAmount": 170,
+          "Approved": 0
+        },
+        {
+          "id": "c-47",
+          "Income": 134,
+          "CreditScore": 631,
+          "DebtToIncomeRatio": 0.62,
+          "EmploymentYears": 7,
+          "LoanAmount": 215,
+          "Approved": 0
+        },
+        {
+          "id": "c-48",
+          "Income": 154,
+          "CreditScore": 471,
+          "DebtToIncomeRatio": 0.4,
+          "EmploymentYears": 12,
+          "LoanAmount": 290,
+          "Approved": 0
+        },
+        {
+          "id": "c-49",
+          "Income": 80,
+          "CreditScore": 630,
+          "DebtToIncomeRatio": 0.37,
+          "EmploymentYears": 10,
+          "LoanAmount": 196,
+          "Approved": 0
+        },
+        {
+          "id": "c-50",
+          "Income": 199,
+          "CreditScore": 773,
+          "DebtToIncomeRatio": 0.29,
+          "EmploymentYears": 16,
+          "LoanAmount": 688,
+          "Approved": 1
+        },
+        {
+          "id": "c-51",
+          "Income": 127,
+          "CreditScore": 583,
+          "DebtToIncomeRatio": 0.48,
+          "EmploymentYears": 12,
+          "LoanAmount": 379,
+          "Approved": 0
+        },
+        {
+          "id": "c-52",
+          "Income": 91,
+          "CreditScore": 490,
+          "DebtToIncomeRatio": 0.56,
+          "EmploymentYears": 2,
+          "LoanAmount": 169,
+          "Approved": 0
+        },
+        {
+          "id": "c-53",
+          "Income": 175,
+          "CreditScore": 791,
+          "DebtToIncomeRatio": 0.09,
+          "EmploymentYears": 14,
+          "LoanAmount": 403,
+          "Approved": 1
+        },
+        {
+          "id": "c-54",
+          "Income": 129,
+          "CreditScore": 826,
+          "DebtToIncomeRatio": 0.31,
+          "EmploymentYears": 8,
+          "LoanAmount": 316,
+          "Approved": 1
+        },
+        {
+          "id": "c-55",
+          "Income": 55,
+          "CreditScore": 772,
+          "DebtToIncomeRatio": 0.37,
+          "EmploymentYears": 13,
+          "LoanAmount": 127,
+          "Approved": 1
+        },
+        {
+          "id": "c-56",
+          "Income": 95,
+          "CreditScore": 499,
+          "DebtToIncomeRatio": 0.3,
+          "EmploymentYears": 11,
+          "LoanAmount": 301,
+          "Approved": 0
+        },
+        {
+          "id": "c-57",
+          "Income": 244,
+          "CreditScore": 604,
+          "DebtToIncomeRatio": 0.19,
+          "EmploymentYears": 3,
+          "LoanAmount": 423,
+          "Approved": 1
+        },
+        {
+          "id": "c-58",
+          "Income": 115,
+          "CreditScore": 672,
+          "DebtToIncomeRatio": 0.36,
+          "EmploymentYears": 0,
+          "LoanAmount": 315,
+          "Approved": 0
+        },
+        {
+          "id": "c-59",
+          "Income": 196,
+          "CreditScore": 689,
+          "DebtToIncomeRatio": 0.52,
+          "EmploymentYears": 10,
+          "LoanAmount": 558,
+          "Approved": 1
+        },
+        {
+          "id": "c-60",
+          "Income": 181,
+          "CreditScore": 524,
+          "DebtToIncomeRatio": 0.54,
+          "EmploymentYears": 10,
+          "LoanAmount": 555,
+          "Approved": 0
+        },
+        {
+          "id": "c-61",
+          "Income": 46,
+          "CreditScore": 710,
+          "DebtToIncomeRatio": 0.68,
+          "EmploymentYears": 20,
+          "LoanAmount": 103,
+          "Approved": 0
+        },
+        {
+          "id": "c-62",
+          "Income": 111,
+          "CreditScore": 684,
+          "DebtToIncomeRatio": 0.27,
+          "EmploymentYears": 4,
+          "LoanAmount": 243,
+          "Approved": 0
+        },
+        {
+          "id": "c-63",
+          "Income": 221,
+          "CreditScore": 660,
+          "DebtToIncomeRatio": 0.15,
+          "EmploymentYears": 14,
+          "LoanAmount": 397,
+          "Approved": 1
+        },
+        {
+          "id": "c-64",
+          "Income": 176,
+          "CreditScore": 465,
+          "DebtToIncomeRatio": 0.16,
+          "EmploymentYears": 5,
+          "LoanAmount": 331,
+          "Approved": 0
+        },
+        {
+          "id": "c-65",
+          "Income": 111,
+          "CreditScore": 619,
+          "DebtToIncomeRatio": 0.71,
+          "EmploymentYears": 13,
+          "LoanAmount": 331,
+          "Approved": 0
+        },
+        {
+          "id": "c-66",
+          "Income": 163,
+          "CreditScore": 779,
+          "DebtToIncomeRatio": 0.54,
+          "EmploymentYears": 6,
+          "LoanAmount": 375,
+          "Approved": 1
+        },
+        {
+          "id": "c-67",
+          "Income": 94,
+          "CreditScore": 665,
+          "DebtToIncomeRatio": 0.37,
+          "EmploymentYears": 7,
+          "LoanAmount": 263,
+          "Approved": 0
+        },
+        {
+          "id": "c-68",
+          "Income": 186,
+          "CreditScore": 674,
+          "DebtToIncomeRatio": 0.44,
+          "EmploymentYears": 1,
+          "LoanAmount": 378,
+          "Approved": 0
+        },
+        {
+          "id": "c-69",
+          "Income": 197,
+          "CreditScore": 599,
+          "DebtToIncomeRatio": 0.18,
+          "EmploymentYears": 0,
+          "LoanAmount": 305,
+          "Approved": 1
+        },
+        {
+          "id": "c-70",
+          "Income": 155,
+          "CreditScore": 543,
+          "DebtToIncomeRatio": 0.14,
+          "EmploymentYears": 9,
+          "LoanAmount": 481,
+          "Approved": 0
+        },
+        {
+          "id": "c-71",
+          "Income": 130,
+          "CreditScore": 717,
+          "DebtToIncomeRatio": 0.72,
+          "EmploymentYears": 8,
+          "LoanAmount": 410,
+          "Approved": 0
+        },
+        {
+          "id": "c-72",
+          "Income": 207,
+          "CreditScore": 720,
+          "DebtToIncomeRatio": 0.4,
+          "EmploymentYears": 15,
+          "LoanAmount": 449,
+          "Approved": 1
+        },
+        {
+          "id": "c-73",
+          "Income": 148,
+          "CreditScore": 712,
+          "DebtToIncomeRatio": 0.38,
+          "EmploymentYears": 10,
+          "LoanAmount": 302,
+          "Approved": 1
+        },
+        {
+          "id": "c-74",
+          "Income": 52,
+          "CreditScore": 646,
+          "DebtToIncomeRatio": 0.73,
+          "EmploymentYears": 0,
+          "LoanAmount": 109,
+          "Approved": 0
+        },
+        {
+          "id": "c-75",
+          "Income": 224,
+          "CreditScore": 708,
+          "DebtToIncomeRatio": 0.29,
+          "EmploymentYears": 14,
+          "LoanAmount": 355,
+          "Approved": 1
+        },
+        {
+          "id": "c-76",
+          "Income": 110,
+          "CreditScore": 515,
+          "DebtToIncomeRatio": 0.34,
+          "EmploymentYears": 13,
+          "LoanAmount": 268,
+          "Approved": 0
+        },
+        {
+          "id": "c-77",
+          "Income": 75,
+          "CreditScore": 700,
+          "DebtToIncomeRatio": 0.27,
+          "EmploymentYears": 9,
+          "LoanAmount": 157,
+          "Approved": 0
+        },
+        {
+          "id": "c-78",
+          "Income": 98,
+          "CreditScore": 587,
+          "DebtToIncomeRatio": 0.7,
+          "EmploymentYears": 14,
+          "LoanAmount": 171,
+          "Approved": 0
+        },
+        {
+          "id": "c-79",
+          "Income": 208,
+          "CreditScore": 553,
+          "DebtToIncomeRatio": 0.26,
+          "EmploymentYears": 4,
+          "LoanAmount": 701,
+          "Approved": 0
+        },
+        {
+          "id": "c-80",
+          "Income": 126,
+          "CreditScore": 757,
+          "DebtToIncomeRatio": 0.72,
+          "EmploymentYears": 6,
+          "LoanAmount": 289,
+          "Approved": 0
+        },
+        {
+          "id": "c-81",
+          "Income": 101,
+          "CreditScore": 654,
+          "DebtToIncomeRatio": 0.4,
+          "EmploymentYears": 15,
+          "LoanAmount": 223,
+          "Approved": 1
+        },
+        {
+          "id": "c-82",
+          "Income": 61,
+          "CreditScore": 657,
+          "DebtToIncomeRatio": 0.57,
+          "EmploymentYears": 7,
+          "LoanAmount": 155,
+          "Approved": 0
+        },
+        {
+          "id": "c-83",
+          "Income": 83,
+          "CreditScore": 728,
+          "DebtToIncomeRatio": 0.69,
+          "EmploymentYears": 11,
+          "LoanAmount": 214,
+          "Approved": 0
+        },
+        {
+          "id": "c-84",
+          "Income": 196,
+          "CreditScore": 638,
+          "DebtToIncomeRatio": 0.17,
+          "EmploymentYears": 7,
+          "LoanAmount": 300,
+          "Approved": 1
+        },
+        {
+          "id": "c-85",
+          "Income": 215,
+          "CreditScore": 810,
+          "DebtToIncomeRatio": 0.06,
+          "EmploymentYears": 8,
+          "LoanAmount": 384,
+          "Approved": 1
+        },
+        {
+          "id": "c-86",
+          "Income": 190,
+          "CreditScore": 838,
+          "DebtToIncomeRatio": 0.27,
+          "EmploymentYears": 9,
+          "LoanAmount": 556,
+          "Approved": 1
+        },
+        {
+          "id": "c-87",
+          "Income": 132,
+          "CreditScore": 612,
+          "DebtToIncomeRatio": 0.65,
+          "EmploymentYears": 3,
+          "LoanAmount": 246,
+          "Approved": 0
+        },
+        {
+          "id": "c-88",
+          "Income": 97,
+          "CreditScore": 712,
+          "DebtToIncomeRatio": 0.5,
+          "EmploymentYears": 17,
+          "LoanAmount": 267,
+          "Approved": 1
+        },
+        {
+          "id": "c-89",
+          "Income": 85,
+          "CreditScore": 624,
+          "DebtToIncomeRatio": 0.27,
+          "EmploymentYears": 12,
+          "LoanAmount": 296,
+          "Approved": 0
+        },
+        {
+          "id": "c-90",
+          "Income": 169,
+          "CreditScore": 797,
+          "DebtToIncomeRatio": 0.51,
+          "EmploymentYears": 14,
+          "LoanAmount": 568,
+          "Approved": 1
+        },
+        {
+          "id": "c-91",
+          "Income": 122,
+          "CreditScore": 644,
+          "DebtToIncomeRatio": 0.32,
+          "EmploymentYears": 7,
+          "LoanAmount": 409,
+          "Approved": 0
+        },
+        {
+          "id": "c-92",
+          "Income": 187,
+          "CreditScore": 454,
+          "DebtToIncomeRatio": 0.21,
+          "EmploymentYears": 14,
+          "LoanAmount": 582,
+          "Approved": 0
+        },
+        {
+          "id": "c-93",
+          "Income": 161,
+          "CreditScore": 693,
+          "DebtToIncomeRatio": 0.11,
+          "EmploymentYears": 6,
+          "LoanAmount": 343,
+          "Approved": 1
+        },
+        {
+          "id": "c-94",
+          "Income": 84,
+          "CreditScore": 584,
+          "DebtToIncomeRatio": 0.62,
+          "EmploymentYears": 1,
+          "LoanAmount": 139,
+          "Approved": 0
+        },
+        {
+          "id": "c-95",
+          "Income": 204,
+          "CreditScore": 786,
+          "DebtToIncomeRatio": 0.51,
+          "EmploymentYears": 17,
+          "LoanAmount": 410,
+          "Approved": 1
+        },
+        {
+          "id": "c-96",
+          "Income": 91,
+          "CreditScore": 729,
+          "DebtToIncomeRatio": 0.43,
+          "EmploymentYears": 5,
+          "LoanAmount": 147,
+          "Approved": 0
+        },
+        {
+          "id": "c-97",
+          "Income": 44,
+          "CreditScore": 767,
+          "DebtToIncomeRatio": 0.67,
+          "EmploymentYears": 20,
+          "LoanAmount": 128,
+          "Approved": 0
+        },
+        {
+          "id": "c-98",
+          "Income": 111,
+          "CreditScore": 721,
+          "DebtToIncomeRatio": 0.44,
+          "EmploymentYears": 17,
+          "LoanAmount": 278,
+          "Approved": 1
+        },
+        {
+          "id": "c-99",
+          "Income": 163,
+          "CreditScore": 731,
+          "DebtToIncomeRatio": 0.49,
+          "EmploymentYears": 17,
+          "LoanAmount": 477,
+          "Approved": 1
+        },
+        {
+          "id": "c-100",
+          "Income": 182,
+          "CreditScore": 544,
+          "DebtToIncomeRatio": 0.18,
+          "EmploymentYears": 15,
+          "LoanAmount": 457,
+          "Approved": 1
+        },
+        {
+          "id": "c-101",
+          "Income": 61,
+          "CreditScore": 557,
+          "DebtToIncomeRatio": 0.3,
+          "EmploymentYears": 2,
+          "LoanAmount": 123,
+          "Approved": 0
+        },
+        {
+          "id": "c-102",
+          "Income": 187,
+          "CreditScore": 795,
+          "DebtToIncomeRatio": 0.23,
+          "EmploymentYears": 15,
+          "LoanAmount": 623,
+          "Approved": 1
+        },
+        {
+          "id": "c-103",
+          "Income": 156,
+          "CreditScore": 710,
+          "DebtToIncomeRatio": 0.16,
+          "EmploymentYears": 19,
+          "LoanAmount": 246,
+          "Approved": 1
+        },
+        {
+          "id": "c-104",
+          "Income": 155,
+          "CreditScore": 572,
+          "DebtToIncomeRatio": 0.12,
+          "EmploymentYears": 1,
+          "LoanAmount": 461,
+          "Approved": 0
+        },
+        {
+          "id": "c-105",
+          "Income": 232,
+          "CreditScore": 537,
+          "DebtToIncomeRatio": 0.3,
+          "EmploymentYears": 0,
+          "LoanAmount": 678,
+          "Approved": 0
+        },
+        {
+          "id": "c-106",
+          "Income": 144,
+          "CreditScore": 585,
+          "DebtToIncomeRatio": 0.59,
+          "EmploymentYears": 9,
+          "LoanAmount": 352,
+          "Approved": 0
+        },
+        {
+          "id": "c-107",
+          "Income": 147,
+          "CreditScore": 689,
+          "DebtToIncomeRatio": 0.49,
+          "EmploymentYears": 2,
+          "LoanAmount": 227,
+          "Approved": 0
+        },
+        {
+          "id": "c-108",
+          "Income": 120,
+          "CreditScore": 713,
+          "DebtToIncomeRatio": 0.73,
+          "EmploymentYears": 18,
+          "LoanAmount": 234,
+          "Approved": 1
+        },
+        {
+          "id": "c-109",
+          "Income": 218,
+          "CreditScore": 736,
+          "DebtToIncomeRatio": 0.41,
+          "EmploymentYears": 14,
+          "LoanAmount": 636,
+          "Approved": 1
+        },
+        {
+          "id": "c-110",
+          "Income": 204,
+          "CreditScore": 606,
+          "DebtToIncomeRatio": 0.54,
+          "EmploymentYears": 7,
+          "LoanAmount": 501,
+          "Approved": 0
+        },
+        {
+          "id": "c-111",
+          "Income": 240,
+          "CreditScore": 698,
+          "DebtToIncomeRatio": 0.27,
+          "EmploymentYears": 10,
+          "LoanAmount": 527,
+          "Approved": 1
+        },
+        {
+          "id": "c-112",
+          "Income": 116,
+          "CreditScore": 460,
+          "DebtToIncomeRatio": 0.28,
+          "EmploymentYears": 9,
+          "LoanAmount": 261,
+          "Approved": 0
+        },
+        {
+          "id": "c-113",
+          "Income": 41,
+          "CreditScore": 700,
+          "DebtToIncomeRatio": 0.73,
+          "EmploymentYears": 10,
+          "LoanAmount": 78,
+          "Approved": 0
+        },
+        {
+          "id": "c-114",
+          "Income": 160,
+          "CreditScore": 635,
+          "DebtToIncomeRatio": 0.32,
+          "EmploymentYears": 11,
+          "LoanAmount": 358,
+          "Approved": 1
+        },
+        {
+          "id": "c-115",
+          "Income": 196,
+          "CreditScore": 761,
+          "DebtToIncomeRatio": 0.5,
+          "EmploymentYears": 18,
+          "LoanAmount": 337,
+          "Approved": 1
+        },
+        {
+          "id": "c-116",
+          "Income": 164,
+          "CreditScore": 499,
+          "DebtToIncomeRatio": 0.22,
+          "EmploymentYears": 12,
+          "LoanAmount": 543,
+          "Approved": 0
+        },
+        {
+          "id": "c-117",
+          "Income": 189,
+          "CreditScore": 657,
+          "DebtToIncomeRatio": 0.43,
+          "EmploymentYears": 3,
+          "LoanAmount": 463,
+          "Approved": 0
+        },
+        {
+          "id": "c-118",
+          "Income": 206,
+          "CreditScore": 677,
+          "DebtToIncomeRatio": 0.43,
+          "EmploymentYears": 3,
+          "LoanAmount": 681,
+          "Approved": 0
+        },
+        {
+          "id": "c-119",
+          "Income": 205,
+          "CreditScore": 597,
+          "DebtToIncomeRatio": 0.45,
+          "EmploymentYears": 9,
+          "LoanAmount": 325,
+          "Approved": 1
+        },
+        {
+          "id": "c-120",
+          "Income": 184,
+          "CreditScore": 719,
+          "DebtToIncomeRatio": 0.41,
+          "EmploymentYears": 7,
+          "LoanAmount": 407,
+          "Approved": 1
+        },
+        {
+          "id": "c-121",
+          "Income": 42,
+          "CreditScore": 538,
+          "DebtToIncomeRatio": 0.74,
+          "EmploymentYears": 6,
+          "LoanAmount": 108,
+          "Approved": 0
+        },
+        {
+          "id": "c-122",
+          "Income": 189,
+          "CreditScore": 584,
+          "DebtToIncomeRatio": 0.28,
+          "EmploymentYears": 6,
+          "LoanAmount": 427,
+          "Approved": 1
+        },
+        {
+          "id": "c-123",
+          "Income": 177,
+          "CreditScore": 656,
+          "DebtToIncomeRatio": 0.42,
+          "EmploymentYears": 7,
+          "LoanAmount": 454,
+          "Approved": 1
+        },
+        {
+          "id": "c-124",
+          "Income": 213,
+          "CreditScore": 468,
+          "DebtToIncomeRatio": 0.37,
+          "EmploymentYears": 1,
+          "LoanAmount": 329,
+          "Approved": 0
+        },
+        {
+          "id": "c-125",
+          "Income": 182,
+          "CreditScore": 842,
+          "DebtToIncomeRatio": 0.47,
+          "EmploymentYears": 13,
+          "LoanAmount": 420,
+          "Approved": 1
+        },
+        {
+          "id": "c-126",
+          "Income": 159,
+          "CreditScore": 689,
+          "DebtToIncomeRatio": 0.29,
+          "EmploymentYears": 0,
+          "LoanAmount": 289,
+          "Approved": 1
+        },
+        {
+          "id": "c-127",
+          "Income": 82,
+          "CreditScore": 593,
+          "DebtToIncomeRatio": 0.74,
+          "EmploymentYears": 7,
+          "LoanAmount": 203,
+          "Approved": 0
+        },
+        {
+          "id": "c-128",
+          "Income": 205,
+          "CreditScore": 496,
+          "DebtToIncomeRatio": 0.2,
+          "EmploymentYears": 3,
+          "LoanAmount": 656,
+          "Approved": 0
+        },
+        {
+          "id": "c-129",
+          "Income": 163,
+          "CreditScore": 690,
+          "DebtToIncomeRatio": 0.16,
+          "EmploymentYears": 5,
+          "LoanAmount": 502,
+          "Approved": 1
+        },
+        {
+          "id": "c-130",
+          "Income": 128,
+          "CreditScore": 847,
+          "DebtToIncomeRatio": 0.25,
+          "EmploymentYears": 7,
+          "LoanAmount": 300,
+          "Approved": 1
+        },
+        {
+          "id": "c-131",
+          "Income": 120,
+          "CreditScore": 641,
+          "DebtToIncomeRatio": 0.65,
+          "EmploymentYears": 12,
+          "LoanAmount": 338,
+          "Approved": 0
+        },
+        {
+          "id": "c-132",
+          "Income": 117,
+          "CreditScore": 622,
+          "DebtToIncomeRatio": 0.55,
+          "EmploymentYears": 15,
+          "LoanAmount": 253,
+          "Approved": 0
+        },
+        {
+          "id": "c-133",
+          "Income": 142,
+          "CreditScore": 803,
+          "DebtToIncomeRatio": 0.66,
+          "EmploymentYears": 7,
+          "LoanAmount": 214,
+          "Approved": 1
+        },
+        {
+          "id": "c-134",
+          "Income": 84,
+          "CreditScore": 723,
+          "DebtToIncomeRatio": 0.6,
+          "EmploymentYears": 12,
+          "LoanAmount": 173,
+          "Approved": 0
+        },
+        {
+          "id": "c-135",
+          "Income": 239,
+          "CreditScore": 604,
+          "DebtToIncomeRatio": 0.53,
+          "EmploymentYears": 14,
+          "LoanAmount": 727,
+          "Approved": 1
+        },
+        {
+          "id": "c-136",
+          "Income": 128,
+          "CreditScore": 496,
+          "DebtToIncomeRatio": 0.64,
+          "EmploymentYears": 7,
+          "LoanAmount": 255,
+          "Approved": 0
+        },
+        {
+          "id": "c-137",
+          "Income": 201,
+          "CreditScore": 769,
+          "DebtToIncomeRatio": 0.07,
+          "EmploymentYears": 8,
+          "LoanAmount": 334,
+          "Approved": 1
+        },
+        {
+          "id": "c-138",
+          "Income": 143,
+          "CreditScore": 758,
+          "DebtToIncomeRatio": 0.39,
+          "EmploymentYears": 6,
+          "LoanAmount": 240,
+          "Approved": 1
+        },
+        {
+          "id": "c-139",
+          "Income": 213,
+          "CreditScore": 844,
+          "DebtToIncomeRatio": 0.06,
+          "EmploymentYears": 17,
+          "LoanAmount": 657,
+          "Approved": 1
+        },
+        {
+          "id": "c-140",
+          "Income": 84,
+          "CreditScore": 766,
+          "DebtToIncomeRatio": 0.48,
+          "EmploymentYears": 19,
+          "LoanAmount": 230,
+          "Approved": 1
+        },
+        {
+          "id": "c-141",
+          "Income": 97,
+          "CreditScore": 612,
+          "DebtToIncomeRatio": 0.53,
+          "EmploymentYears": 3,
+          "LoanAmount": 206,
+          "Approved": 0
+        },
+        {
+          "id": "c-142",
+          "Income": 111,
+          "CreditScore": 771,
+          "DebtToIncomeRatio": 0.62,
+          "EmploymentYears": 12,
+          "LoanAmount": 200,
+          "Approved": 1
+        },
+        {
+          "id": "c-143",
+          "Income": 84,
+          "CreditScore": 715,
+          "DebtToIncomeRatio": 0.26,
+          "EmploymentYears": 10,
+          "LoanAmount": 192,
+          "Approved": 1
+        },
+        {
+          "id": "c-144",
+          "Income": 223,
+          "CreditScore": 489,
+          "DebtToIncomeRatio": 0.37,
+          "EmploymentYears": 12,
+          "LoanAmount": 657,
+          "Approved": 1
+        },
+        {
+          "id": "c-145",
+          "Income": 168,
+          "CreditScore": 820,
+          "DebtToIncomeRatio": 0.16,
+          "EmploymentYears": 12,
+          "LoanAmount": 434,
+          "Approved": 1
+        },
+        {
+          "id": "c-146",
+          "Income": 53,
+          "CreditScore": 801,
+          "DebtToIncomeRatio": 0.6,
+          "EmploymentYears": 15,
+          "LoanAmount": 96,
+          "Approved": 1
+        },
+        {
+          "id": "c-147",
+          "Income": 222,
+          "CreditScore": 632,
+          "DebtToIncomeRatio": 0.37,
+          "EmploymentYears": 11,
+          "LoanAmount": 674,
+          "Approved": 1
+        },
+        {
+          "id": "c-148",
+          "Income": 62,
+          "CreditScore": 717,
+          "DebtToIncomeRatio": 0.64,
+          "EmploymentYears": 13,
+          "LoanAmount": 202,
+          "Approved": 0
+        },
+        {
+          "id": "c-149",
+          "Income": 98,
+          "CreditScore": 803,
+          "DebtToIncomeRatio": 0.68,
+          "EmploymentYears": 17,
+          "LoanAmount": 342,
+          "Approved": 1
+        }
+      ],
+      "createdAt": "2026-06-11T04:44:39.919Z",
+      "uploadedBy": "system"
+    },
+    {
+      "id": "diabetes-diagnostic-template",
+      "name": "Diabetes Diagnosis Indicator",
+      "description": "Predicts diagnostic probability of diabetes positive indicators using biomarkers, vitals, and biometric variables.",
+      "rowCount": 120,
+      "colCount": 6,
+      "columns": [
+        {
+          "name": "Age",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 38.5,
+          "median": 36,
+          "min": 21,
+          "max": 76
+        },
+        {
+          "name": "BMI",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 29.8,
+          "median": 29.1,
+          "min": 18.5,
+          "max": 48.2
+        },
+        {
+          "name": "BloodPressure",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 81.2,
+          "median": 80,
+          "min": 60,
+          "max": 110
+        },
+        {
+          "name": "GlucoseLevel",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 121.5,
+          "median": 116,
+          "min": 75,
+          "max": 198
+        },
+        {
+          "name": "InsulinLevel",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 145,
+          "median": 120,
+          "min": 15,
+          "max": 340
+        },
+        {
+          "name": "Outcome",
+          "type": "categorical",
+          "missingCount": 0,
+          "uniqueValues": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "rawData": [
+        {
+          "id": "d-0",
+          "Age": 26,
+          "BMI": 38.9,
+          "BloodPressure": 85,
+          "GlucoseLevel": 94,
+          "InsulinLevel": 71,
+          "Outcome": 1
+        },
+        {
+          "id": "d-1",
+          "Age": 54,
+          "BMI": 33.4,
+          "BloodPressure": 93,
+          "GlucoseLevel": 190,
+          "InsulinLevel": 230,
+          "Outcome": 1
+        },
+        {
+          "id": "d-2",
+          "Age": 56,
+          "BMI": 29.8,
+          "BloodPressure": 91,
+          "GlucoseLevel": 105,
+          "InsulinLevel": 50,
+          "Outcome": 1
+        },
+        {
+          "id": "d-3",
+          "Age": 50,
+          "BMI": 25.8,
+          "BloodPressure": 82,
+          "GlucoseLevel": 189,
+          "InsulinLevel": 68,
+          "Outcome": 1
+        },
+        {
+          "id": "d-4",
+          "Age": 65,
+          "BMI": 26.1,
+          "BloodPressure": 72,
+          "GlucoseLevel": 116,
+          "InsulinLevel": 150,
+          "Outcome": 1
+        },
+        {
+          "id": "d-5",
+          "Age": 46,
+          "BMI": 34.9,
+          "BloodPressure": 96,
+          "GlucoseLevel": 207,
+          "InsulinLevel": 119,
+          "Outcome": 1
+        },
+        {
+          "id": "d-6",
+          "Age": 35,
+          "BMI": 37.8,
+          "BloodPressure": 112,
+          "GlucoseLevel": 97,
+          "InsulinLevel": 150,
+          "Outcome": 1
+        },
+        {
+          "id": "d-7",
+          "Age": 73,
+          "BMI": 31.8,
+          "BloodPressure": 107,
+          "GlucoseLevel": 122,
+          "InsulinLevel": 276,
+          "Outcome": 1
+        },
+        {
+          "id": "d-8",
+          "Age": 26,
+          "BMI": 34.5,
+          "BloodPressure": 70,
+          "GlucoseLevel": 168,
+          "InsulinLevel": 157,
+          "Outcome": 1
+        },
+        {
+          "id": "d-9",
+          "Age": 65,
+          "BMI": 29.2,
+          "BloodPressure": 75,
+          "GlucoseLevel": 184,
+          "InsulinLevel": 344,
+          "Outcome": 1
+        },
+        {
+          "id": "d-10",
+          "Age": 59,
+          "BMI": 32.1,
+          "BloodPressure": 107,
+          "GlucoseLevel": 137,
+          "InsulinLevel": 235,
+          "Outcome": 1
+        },
+        {
+          "id": "d-11",
+          "Age": 73,
+          "BMI": 27.3,
+          "BloodPressure": 82,
+          "GlucoseLevel": 194,
+          "InsulinLevel": 114,
+          "Outcome": 1
+        },
+        {
+          "id": "d-12",
+          "Age": 56,
+          "BMI": 37.5,
+          "BloodPressure": 70,
+          "GlucoseLevel": 110,
+          "InsulinLevel": 260,
+          "Outcome": 1
+        },
+        {
+          "id": "d-13",
+          "Age": 22,
+          "BMI": 36,
+          "BloodPressure": 90,
+          "GlucoseLevel": 164,
+          "InsulinLevel": 111,
+          "Outcome": 1
+        },
+        {
+          "id": "d-14",
+          "Age": 24,
+          "BMI": 27.6,
+          "BloodPressure": 79,
+          "GlucoseLevel": 162,
+          "InsulinLevel": 169,
+          "Outcome": 1
+        },
+        {
+          "id": "d-15",
+          "Age": 39,
+          "BMI": 28.5,
+          "BloodPressure": 81,
+          "GlucoseLevel": 81,
+          "InsulinLevel": 81,
+          "Outcome": 0
+        },
+        {
+          "id": "d-16",
+          "Age": 65,
+          "BMI": 43.2,
+          "BloodPressure": 90,
+          "GlucoseLevel": 133,
+          "InsulinLevel": 21,
+          "Outcome": 1
+        },
+        {
+          "id": "d-17",
+          "Age": 61,
+          "BMI": 22.3,
+          "BloodPressure": 93,
+          "GlucoseLevel": 155,
+          "InsulinLevel": 133,
+          "Outcome": 1
+        },
+        {
+          "id": "d-18",
+          "Age": 35,
+          "BMI": 29.5,
+          "BloodPressure": 84,
+          "GlucoseLevel": 94,
+          "InsulinLevel": 253,
+          "Outcome": 0
+        },
+        {
+          "id": "d-19",
+          "Age": 46,
+          "BMI": 24.6,
+          "BloodPressure": 95,
+          "GlucoseLevel": 128,
+          "InsulinLevel": 262,
+          "Outcome": 1
+        },
+        {
+          "id": "d-20",
+          "Age": 36,
+          "BMI": 31.5,
+          "BloodPressure": 77,
+          "GlucoseLevel": 97,
+          "InsulinLevel": 269,
+          "Outcome": 1
+        },
+        {
+          "id": "d-21",
+          "Age": 67,
+          "BMI": 30.7,
+          "BloodPressure": 79,
+          "GlucoseLevel": 144,
+          "InsulinLevel": 218,
+          "Outcome": 1
+        },
+        {
+          "id": "d-22",
+          "Age": 48,
+          "BMI": 28,
+          "BloodPressure": 88,
+          "GlucoseLevel": 197,
+          "InsulinLevel": 147,
+          "Outcome": 1
+        },
+        {
+          "id": "d-23",
+          "Age": 58,
+          "BMI": 26.8,
+          "BloodPressure": 72,
+          "GlucoseLevel": 100,
+          "InsulinLevel": 142,
+          "Outcome": 1
+        },
+        {
+          "id": "d-24",
+          "Age": 73,
+          "BMI": 29.5,
+          "BloodPressure": 102,
+          "GlucoseLevel": 130,
+          "InsulinLevel": 70,
+          "Outcome": 1
+        },
+        {
+          "id": "d-25",
+          "Age": 41,
+          "BMI": 36.8,
+          "BloodPressure": 85,
+          "GlucoseLevel": 155,
+          "InsulinLevel": 82,
+          "Outcome": 1
+        },
+        {
+          "id": "d-26",
+          "Age": 60,
+          "BMI": 42.7,
+          "BloodPressure": 95,
+          "GlucoseLevel": 147,
+          "InsulinLevel": 315,
+          "Outcome": 1
+        },
+        {
+          "id": "d-27",
+          "Age": 71,
+          "BMI": 30.5,
+          "BloodPressure": 94,
+          "GlucoseLevel": 104,
+          "InsulinLevel": 154,
+          "Outcome": 1
+        },
+        {
+          "id": "d-28",
+          "Age": 36,
+          "BMI": 29.9,
+          "BloodPressure": 72,
+          "GlucoseLevel": 155,
+          "InsulinLevel": 226,
+          "Outcome": 1
+        },
+        {
+          "id": "d-29",
+          "Age": 42,
+          "BMI": 41.9,
+          "BloodPressure": 84,
+          "GlucoseLevel": 180,
+          "InsulinLevel": 154,
+          "Outcome": 1
+        },
+        {
+          "id": "d-30",
+          "Age": 22,
+          "BMI": 21.3,
+          "BloodPressure": 88,
+          "GlucoseLevel": 142,
+          "InsulinLevel": 233,
+          "Outcome": 0
+        },
+        {
+          "id": "d-31",
+          "Age": 27,
+          "BMI": 36,
+          "BloodPressure": 99,
+          "GlucoseLevel": 163,
+          "InsulinLevel": 203,
+          "Outcome": 1
+        },
+        {
+          "id": "d-32",
+          "Age": 42,
+          "BMI": 28.2,
+          "BloodPressure": 83,
+          "GlucoseLevel": 125,
+          "InsulinLevel": 207,
+          "Outcome": 1
+        },
+        {
+          "id": "d-33",
+          "Age": 38,
+          "BMI": 37,
+          "BloodPressure": 92,
+          "GlucoseLevel": 139,
+          "InsulinLevel": 160,
+          "Outcome": 1
+        },
+        {
+          "id": "d-34",
+          "Age": 24,
+          "BMI": 34.7,
+          "BloodPressure": 76,
+          "GlucoseLevel": 150,
+          "InsulinLevel": 118,
+          "Outcome": 1
+        },
+        {
+          "id": "d-35",
+          "Age": 22,
+          "BMI": 32.3,
+          "BloodPressure": 73,
+          "GlucoseLevel": 120,
+          "InsulinLevel": 114,
+          "Outcome": 0
+        },
+        {
+          "id": "d-36",
+          "Age": 27,
+          "BMI": 20.8,
+          "BloodPressure": 68,
+          "GlucoseLevel": 151,
+          "InsulinLevel": 298,
+          "Outcome": 0
+        },
+        {
+          "id": "d-37",
+          "Age": 75,
+          "BMI": 34.6,
+          "BloodPressure": 84,
+          "GlucoseLevel": 209,
+          "InsulinLevel": 200,
+          "Outcome": 1
+        },
+        {
+          "id": "d-38",
+          "Age": 31,
+          "BMI": 29.8,
+          "BloodPressure": 93,
+          "GlucoseLevel": 164,
+          "InsulinLevel": 168,
+          "Outcome": 1
+        },
+        {
+          "id": "d-39",
+          "Age": 69,
+          "BMI": 40.6,
+          "BloodPressure": 78,
+          "GlucoseLevel": 113,
+          "InsulinLevel": 208,
+          "Outcome": 1
+        },
+        {
+          "id": "d-40",
+          "Age": 66,
+          "BMI": 42.9,
+          "BloodPressure": 103,
+          "GlucoseLevel": 195,
+          "InsulinLevel": 260,
+          "Outcome": 1
+        },
+        {
+          "id": "d-41",
+          "Age": 25,
+          "BMI": 38.4,
+          "BloodPressure": 74,
+          "GlucoseLevel": 144,
+          "InsulinLevel": 315,
+          "Outcome": 1
+        },
+        {
+          "id": "d-42",
+          "Age": 51,
+          "BMI": 28.8,
+          "BloodPressure": 64,
+          "GlucoseLevel": 125,
+          "InsulinLevel": 283,
+          "Outcome": 1
+        },
+        {
+          "id": "d-43",
+          "Age": 55,
+          "BMI": 40.1,
+          "BloodPressure": 109,
+          "GlucoseLevel": 191,
+          "InsulinLevel": 289,
+          "Outcome": 1
+        },
+        {
+          "id": "d-44",
+          "Age": 57,
+          "BMI": 31.9,
+          "BloodPressure": 97,
+          "GlucoseLevel": 174,
+          "InsulinLevel": 285,
+          "Outcome": 1
+        },
+        {
+          "id": "d-45",
+          "Age": 33,
+          "BMI": 24.9,
+          "BloodPressure": 91,
+          "GlucoseLevel": 125,
+          "InsulinLevel": 269,
+          "Outcome": 0
+        },
+        {
+          "id": "d-46",
+          "Age": 63,
+          "BMI": 30.8,
+          "BloodPressure": 69,
+          "GlucoseLevel": 183,
+          "InsulinLevel": 284,
+          "Outcome": 1
+        },
+        {
+          "id": "d-47",
+          "Age": 52,
+          "BMI": 33.8,
+          "BloodPressure": 83,
+          "GlucoseLevel": 186,
+          "InsulinLevel": 291,
+          "Outcome": 1
+        },
+        {
+          "id": "d-48",
+          "Age": 71,
+          "BMI": 35.3,
+          "BloodPressure": 73,
+          "GlucoseLevel": 160,
+          "InsulinLevel": 171,
+          "Outcome": 1
+        },
+        {
+          "id": "d-49",
+          "Age": 67,
+          "BMI": 32.8,
+          "BloodPressure": 109,
+          "GlucoseLevel": 105,
+          "InsulinLevel": 254,
+          "Outcome": 1
+        },
+        {
+          "id": "d-50",
+          "Age": 47,
+          "BMI": 38.2,
+          "BloodPressure": 88,
+          "GlucoseLevel": 185,
+          "InsulinLevel": 155,
+          "Outcome": 1
+        },
+        {
+          "id": "d-51",
+          "Age": 56,
+          "BMI": 32.9,
+          "BloodPressure": 87,
+          "GlucoseLevel": 128,
+          "InsulinLevel": 117,
+          "Outcome": 1
+        },
+        {
+          "id": "d-52",
+          "Age": 48,
+          "BMI": 32.3,
+          "BloodPressure": 107,
+          "GlucoseLevel": 167,
+          "InsulinLevel": 292,
+          "Outcome": 1
+        },
+        {
+          "id": "d-53",
+          "Age": 32,
+          "BMI": 18.6,
+          "BloodPressure": 65,
+          "GlucoseLevel": 142,
+          "InsulinLevel": 316,
+          "Outcome": 0
+        },
+        {
+          "id": "d-54",
+          "Age": 68,
+          "BMI": 27.2,
+          "BloodPressure": 65,
+          "GlucoseLevel": 187,
+          "InsulinLevel": 242,
+          "Outcome": 1
+        },
+        {
+          "id": "d-55",
+          "Age": 49,
+          "BMI": 32.1,
+          "BloodPressure": 84,
+          "GlucoseLevel": 177,
+          "InsulinLevel": 341,
+          "Outcome": 1
+        },
+        {
+          "id": "d-56",
+          "Age": 67,
+          "BMI": 36.8,
+          "BloodPressure": 103,
+          "GlucoseLevel": 112,
+          "InsulinLevel": 154,
+          "Outcome": 1
+        },
+        {
+          "id": "d-57",
+          "Age": 23,
+          "BMI": 34.1,
+          "BloodPressure": 99,
+          "GlucoseLevel": 96,
+          "InsulinLevel": 231,
+          "Outcome": 1
+        },
+        {
+          "id": "d-58",
+          "Age": 62,
+          "BMI": 26.2,
+          "BloodPressure": 70,
+          "GlucoseLevel": 108,
+          "InsulinLevel": 65,
+          "Outcome": 1
+        },
+        {
+          "id": "d-59",
+          "Age": 63,
+          "BMI": 23.5,
+          "BloodPressure": 66,
+          "GlucoseLevel": 131,
+          "InsulinLevel": 69,
+          "Outcome": 1
+        },
+        {
+          "id": "d-60",
+          "Age": 35,
+          "BMI": 37.5,
+          "BloodPressure": 107,
+          "GlucoseLevel": 170,
+          "InsulinLevel": 248,
+          "Outcome": 1
+        },
+        {
+          "id": "d-61",
+          "Age": 50,
+          "BMI": 31.2,
+          "BloodPressure": 110,
+          "GlucoseLevel": 134,
+          "InsulinLevel": 85,
+          "Outcome": 1
+        },
+        {
+          "id": "d-62",
+          "Age": 65,
+          "BMI": 34.3,
+          "BloodPressure": 87,
+          "GlucoseLevel": 191,
+          "InsulinLevel": 200,
+          "Outcome": 1
+        },
+        {
+          "id": "d-63",
+          "Age": 76,
+          "BMI": 29.6,
+          "BloodPressure": 78,
+          "GlucoseLevel": 105,
+          "InsulinLevel": 16,
+          "Outcome": 1
+        },
+        {
+          "id": "d-64",
+          "Age": 38,
+          "BMI": 19.7,
+          "BloodPressure": 69,
+          "GlucoseLevel": 96,
+          "InsulinLevel": 199,
+          "Outcome": 0
+        },
+        {
+          "id": "d-65",
+          "Age": 54,
+          "BMI": 38.9,
+          "BloodPressure": 87,
+          "GlucoseLevel": 157,
+          "InsulinLevel": 74,
+          "Outcome": 1
+        },
+        {
+          "id": "d-66",
+          "Age": 66,
+          "BMI": 21.7,
+          "BloodPressure": 90,
+          "GlucoseLevel": 162,
+          "InsulinLevel": 146,
+          "Outcome": 1
+        },
+        {
+          "id": "d-67",
+          "Age": 54,
+          "BMI": 26.8,
+          "BloodPressure": 77,
+          "GlucoseLevel": 118,
+          "InsulinLevel": 168,
+          "Outcome": 1
+        },
+        {
+          "id": "d-68",
+          "Age": 27,
+          "BMI": 19.3,
+          "BloodPressure": 87,
+          "GlucoseLevel": 133,
+          "InsulinLevel": 220,
+          "Outcome": 0
+        },
+        {
+          "id": "d-69",
+          "Age": 73,
+          "BMI": 31.1,
+          "BloodPressure": 88,
+          "GlucoseLevel": 132,
+          "InsulinLevel": 127,
+          "Outcome": 1
+        },
+        {
+          "id": "d-70",
+          "Age": 21,
+          "BMI": 32.6,
+          "BloodPressure": 75,
+          "GlucoseLevel": 187,
+          "InsulinLevel": 155,
+          "Outcome": 1
+        },
+        {
+          "id": "d-71",
+          "Age": 67,
+          "BMI": 38.9,
+          "BloodPressure": 105,
+          "GlucoseLevel": 130,
+          "InsulinLevel": 16,
+          "Outcome": 1
+        },
+        {
+          "id": "d-72",
+          "Age": 71,
+          "BMI": 31.2,
+          "BloodPressure": 100,
+          "GlucoseLevel": 190,
+          "InsulinLevel": 178,
+          "Outcome": 1
+        },
+        {
+          "id": "d-73",
+          "Age": 60,
+          "BMI": 43,
+          "BloodPressure": 94,
+          "GlucoseLevel": 104,
+          "InsulinLevel": 191,
+          "Outcome": 1
+        },
+        {
+          "id": "d-74",
+          "Age": 55,
+          "BMI": 39.1,
+          "BloodPressure": 106,
+          "GlucoseLevel": 164,
+          "InsulinLevel": 166,
+          "Outcome": 1
+        },
+        {
+          "id": "d-75",
+          "Age": 41,
+          "BMI": 33.8,
+          "BloodPressure": 104,
+          "GlucoseLevel": 146,
+          "InsulinLevel": 194,
+          "Outcome": 1
+        },
+        {
+          "id": "d-76",
+          "Age": 70,
+          "BMI": 41.5,
+          "BloodPressure": 92,
+          "GlucoseLevel": 145,
+          "InsulinLevel": 297,
+          "Outcome": 1
+        },
+        {
+          "id": "d-77",
+          "Age": 37,
+          "BMI": 27.9,
+          "BloodPressure": 67,
+          "GlucoseLevel": 172,
+          "InsulinLevel": 301,
+          "Outcome": 1
+        },
+        {
+          "id": "d-78",
+          "Age": 26,
+          "BMI": 40.2,
+          "BloodPressure": 110,
+          "GlucoseLevel": 95,
+          "InsulinLevel": 212,
+          "Outcome": 1
+        },
+        {
+          "id": "d-79",
+          "Age": 48,
+          "BMI": 28.9,
+          "BloodPressure": 74,
+          "GlucoseLevel": 104,
+          "InsulinLevel": 198,
+          "Outcome": 1
+        },
+        {
+          "id": "d-80",
+          "Age": 28,
+          "BMI": 23.3,
+          "BloodPressure": 98,
+          "GlucoseLevel": 101,
+          "InsulinLevel": 295,
+          "Outcome": 0
+        },
+        {
+          "id": "d-81",
+          "Age": 57,
+          "BMI": 32.9,
+          "BloodPressure": 79,
+          "GlucoseLevel": 202,
+          "InsulinLevel": 282,
+          "Outcome": 1
+        },
+        {
+          "id": "d-82",
+          "Age": 75,
+          "BMI": 40.9,
+          "BloodPressure": 84,
+          "GlucoseLevel": 184,
+          "InsulinLevel": 306,
+          "Outcome": 1
+        },
+        {
+          "id": "d-83",
+          "Age": 40,
+          "BMI": 29.4,
+          "BloodPressure": 104,
+          "GlucoseLevel": 138,
+          "InsulinLevel": 229,
+          "Outcome": 1
+        },
+        {
+          "id": "d-84",
+          "Age": 61,
+          "BMI": 41.7,
+          "BloodPressure": 88,
+          "GlucoseLevel": 163,
+          "InsulinLevel": 67,
+          "Outcome": 1
+        },
+        {
+          "id": "d-85",
+          "Age": 40,
+          "BMI": 40,
+          "BloodPressure": 72,
+          "GlucoseLevel": 109,
+          "InsulinLevel": 86,
+          "Outcome": 1
+        },
+        {
+          "id": "d-86",
+          "Age": 56,
+          "BMI": 41.5,
+          "BloodPressure": 95,
+          "GlucoseLevel": 108,
+          "InsulinLevel": 117,
+          "Outcome": 1
+        },
+        {
+          "id": "d-87",
+          "Age": 30,
+          "BMI": 22.3,
+          "BloodPressure": 98,
+          "GlucoseLevel": 86,
+          "InsulinLevel": 105,
+          "Outcome": 0
+        },
+        {
+          "id": "d-88",
+          "Age": 41,
+          "BMI": 28.1,
+          "BloodPressure": 80,
+          "GlucoseLevel": 150,
+          "InsulinLevel": 229,
+          "Outcome": 1
+        },
+        {
+          "id": "d-89",
+          "Age": 66,
+          "BMI": 37.6,
+          "BloodPressure": 70,
+          "GlucoseLevel": 200,
+          "InsulinLevel": 219,
+          "Outcome": 1
+        },
+        {
+          "id": "d-90",
+          "Age": 36,
+          "BMI": 30,
+          "BloodPressure": 78,
+          "GlucoseLevel": 168,
+          "InsulinLevel": 215,
+          "Outcome": 1
+        },
+        {
+          "id": "d-91",
+          "Age": 30,
+          "BMI": 33,
+          "BloodPressure": 101,
+          "GlucoseLevel": 136,
+          "InsulinLevel": 286,
+          "Outcome": 1
+        },
+        {
+          "id": "d-92",
+          "Age": 69,
+          "BMI": 42.5,
+          "BloodPressure": 93,
+          "GlucoseLevel": 145,
+          "InsulinLevel": 186,
+          "Outcome": 1
+        },
+        {
+          "id": "d-93",
+          "Age": 62,
+          "BMI": 30,
+          "BloodPressure": 75,
+          "GlucoseLevel": 194,
+          "InsulinLevel": 131,
+          "Outcome": 1
+        },
+        {
+          "id": "d-94",
+          "Age": 26,
+          "BMI": 33.1,
+          "BloodPressure": 82,
+          "GlucoseLevel": 137,
+          "InsulinLevel": 157,
+          "Outcome": 1
+        },
+        {
+          "id": "d-95",
+          "Age": 32,
+          "BMI": 38.6,
+          "BloodPressure": 70,
+          "GlucoseLevel": 173,
+          "InsulinLevel": 340,
+          "Outcome": 1
+        },
+        {
+          "id": "d-96",
+          "Age": 30,
+          "BMI": 21.8,
+          "BloodPressure": 91,
+          "GlucoseLevel": 89,
+          "InsulinLevel": 100,
+          "Outcome": 0
+        },
+        {
+          "id": "d-97",
+          "Age": 27,
+          "BMI": 23.9,
+          "BloodPressure": 102,
+          "GlucoseLevel": 144,
+          "InsulinLevel": 306,
+          "Outcome": 1
+        },
+        {
+          "id": "d-98",
+          "Age": 49,
+          "BMI": 37.9,
+          "BloodPressure": 84,
+          "GlucoseLevel": 157,
+          "InsulinLevel": 200,
+          "Outcome": 1
+        },
+        {
+          "id": "d-99",
+          "Age": 47,
+          "BMI": 26.9,
+          "BloodPressure": 92,
+          "GlucoseLevel": 168,
+          "InsulinLevel": 165,
+          "Outcome": 1
+        },
+        {
+          "id": "d-100",
+          "Age": 40,
+          "BMI": 40.4,
+          "BloodPressure": 84,
+          "GlucoseLevel": 137,
+          "InsulinLevel": 136,
+          "Outcome": 1
+        },
+        {
+          "id": "d-101",
+          "Age": 48,
+          "BMI": 27.4,
+          "BloodPressure": 93,
+          "GlucoseLevel": 183,
+          "InsulinLevel": 319,
+          "Outcome": 1
+        },
+        {
+          "id": "d-102",
+          "Age": 54,
+          "BMI": 23.3,
+          "BloodPressure": 91,
+          "GlucoseLevel": 113,
+          "InsulinLevel": 213,
+          "Outcome": 1
+        },
+        {
+          "id": "d-103",
+          "Age": 48,
+          "BMI": 42,
+          "BloodPressure": 92,
+          "GlucoseLevel": 150,
+          "InsulinLevel": 199,
+          "Outcome": 1
+        },
+        {
+          "id": "d-104",
+          "Age": 41,
+          "BMI": 41.8,
+          "BloodPressure": 76,
+          "GlucoseLevel": 111,
+          "InsulinLevel": 176,
+          "Outcome": 1
+        },
+        {
+          "id": "d-105",
+          "Age": 35,
+          "BMI": 21.4,
+          "BloodPressure": 91,
+          "GlucoseLevel": 129,
+          "InsulinLevel": 246,
+          "Outcome": 0
+        },
+        {
+          "id": "d-106",
+          "Age": 59,
+          "BMI": 34.7,
+          "BloodPressure": 109,
+          "GlucoseLevel": 155,
+          "InsulinLevel": 228,
+          "Outcome": 1
+        },
+        {
+          "id": "d-107",
+          "Age": 50,
+          "BMI": 25.7,
+          "BloodPressure": 96,
+          "GlucoseLevel": 189,
+          "InsulinLevel": 271,
+          "Outcome": 1
+        },
+        {
+          "id": "d-108",
+          "Age": 69,
+          "BMI": 38.2,
+          "BloodPressure": 98,
+          "GlucoseLevel": 104,
+          "InsulinLevel": 262,
+          "Outcome": 1
+        },
+        {
+          "id": "d-109",
+          "Age": 38,
+          "BMI": 23.5,
+          "BloodPressure": 99,
+          "GlucoseLevel": 136,
+          "InsulinLevel": 65,
+          "Outcome": 1
+        },
+        {
+          "id": "d-110",
+          "Age": 72,
+          "BMI": 37.7,
+          "BloodPressure": 112,
+          "GlucoseLevel": 181,
+          "InsulinLevel": 230,
+          "Outcome": 1
+        },
+        {
+          "id": "d-111",
+          "Age": 72,
+          "BMI": 37.4,
+          "BloodPressure": 98,
+          "GlucoseLevel": 175,
+          "InsulinLevel": 73,
+          "Outcome": 1
+        },
+        {
+          "id": "d-112",
+          "Age": 26,
+          "BMI": 26.3,
+          "BloodPressure": 87,
+          "GlucoseLevel": 180,
+          "InsulinLevel": 175,
+          "Outcome": 1
+        },
+        {
+          "id": "d-113",
+          "Age": 70,
+          "BMI": 34.9,
+          "BloodPressure": 101,
+          "GlucoseLevel": 111,
+          "InsulinLevel": 202,
+          "Outcome": 1
+        },
+        {
+          "id": "d-114",
+          "Age": 58,
+          "BMI": 29.1,
+          "BloodPressure": 74,
+          "GlucoseLevel": 109,
+          "InsulinLevel": 223,
+          "Outcome": 1
+        },
+        {
+          "id": "d-115",
+          "Age": 43,
+          "BMI": 30.7,
+          "BloodPressure": 80,
+          "GlucoseLevel": 123,
+          "InsulinLevel": 272,
+          "Outcome": 1
+        },
+        {
+          "id": "d-116",
+          "Age": 31,
+          "BMI": 18.7,
+          "BloodPressure": 63,
+          "GlucoseLevel": 94,
+          "InsulinLevel": 235,
+          "Outcome": 0
+        },
+        {
+          "id": "d-117",
+          "Age": 39,
+          "BMI": 24.9,
+          "BloodPressure": 91,
+          "GlucoseLevel": 129,
+          "InsulinLevel": 241,
+          "Outcome": 1
+        },
+        {
+          "id": "d-118",
+          "Age": 66,
+          "BMI": 41.4,
+          "BloodPressure": 88,
+          "GlucoseLevel": 136,
+          "InsulinLevel": 232,
+          "Outcome": 1
+        },
+        {
+          "id": "d-119",
+          "Age": 29,
+          "BMI": 22.8,
+          "BloodPressure": 105,
+          "GlucoseLevel": 112,
+          "InsulinLevel": 139,
+          "Outcome": 0
+        }
+      ],
+      "createdAt": "2026-06-11T04:44:39.920Z",
+      "uploadedBy": "system"
+    },
+    {
+      "id": "hr-churn-template",
+      "name": "HR Employee Attrition Risk",
+      "description": "Predicts company attrition risk (employee leaving) based on evaluation benchmarks, hours worked, tenure, and satisfaction indexes.",
+      "rowCount": 100,
+      "colCount": 6,
+      "columns": [
+        {
+          "name": "SatisfactionLevel",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 0.61,
+          "median": 0.64,
+          "min": 0.1,
+          "max": 1
+        },
+        {
+          "name": "LastEvaluation",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 0.71,
+          "median": 0.72,
+          "min": 0.36,
+          "max": 1
+        },
+        {
+          "name": "MonthlyHours",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 200,
+          "median": 195,
+          "min": 120,
+          "max": 310
+        },
+        {
+          "name": "YearsWithCompany",
+          "type": "numeric",
+          "missingCount": 0,
+          "mean": 4.2,
+          "median": 4,
+          "min": 2,
+          "max": 10
+        },
+        {
+          "name": "PromotionLast5Years",
+          "type": "categorical",
+          "missingCount": 0,
+          "uniqueValues": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "Left",
+          "type": "categorical",
+          "missingCount": 0,
+          "uniqueValues": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "rawData": [
+        {
+          "id": "h-0",
+          "SatisfactionLevel": 0.46,
+          "LastEvaluation": 0.83,
+          "MonthlyHours": 271,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-1",
+          "SatisfactionLevel": 0.16,
+          "LastEvaluation": 0.41,
+          "MonthlyHours": 291,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-2",
+          "SatisfactionLevel": 0.15,
+          "LastEvaluation": 0.71,
+          "MonthlyHours": 264,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-3",
+          "SatisfactionLevel": 0.23,
+          "LastEvaluation": 0.98,
+          "MonthlyHours": 184,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-4",
+          "SatisfactionLevel": 0.46,
+          "LastEvaluation": 0.64,
+          "MonthlyHours": 283,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-5",
+          "SatisfactionLevel": 0.6,
+          "LastEvaluation": 0.97,
+          "MonthlyHours": 277,
+          "YearsWithCompany": 8,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-6",
+          "SatisfactionLevel": 0.62,
+          "LastEvaluation": 0.44,
+          "MonthlyHours": 232,
+          "YearsWithCompany": 2,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-7",
+          "SatisfactionLevel": 0.56,
+          "LastEvaluation": 0.44,
+          "MonthlyHours": 174,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-8",
+          "SatisfactionLevel": 0.83,
+          "LastEvaluation": 0.64,
+          "MonthlyHours": 169,
+          "YearsWithCompany": 8,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-9",
+          "SatisfactionLevel": 0.11,
+          "LastEvaluation": 0.59,
+          "MonthlyHours": 268,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-10",
+          "SatisfactionLevel": 0.52,
+          "LastEvaluation": 0.46,
+          "MonthlyHours": 250,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-11",
+          "SatisfactionLevel": 0.64,
+          "LastEvaluation": 0.77,
+          "MonthlyHours": 212,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-12",
+          "SatisfactionLevel": 0.42,
+          "LastEvaluation": 0.77,
+          "MonthlyHours": 238,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-13",
+          "SatisfactionLevel": 0.15,
+          "LastEvaluation": 0.57,
+          "MonthlyHours": 258,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-14",
+          "SatisfactionLevel": 0.95,
+          "LastEvaluation": 0.47,
+          "MonthlyHours": 150,
+          "YearsWithCompany": 8,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-15",
+          "SatisfactionLevel": 0.72,
+          "LastEvaluation": 0.68,
+          "MonthlyHours": 308,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-16",
+          "SatisfactionLevel": 0.99,
+          "LastEvaluation": 0.75,
+          "MonthlyHours": 176,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-17",
+          "SatisfactionLevel": 0.21,
+          "LastEvaluation": 0.72,
+          "MonthlyHours": 262,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-18",
+          "SatisfactionLevel": 0.82,
+          "LastEvaluation": 0.57,
+          "MonthlyHours": 245,
+          "YearsWithCompany": 10,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-19",
+          "SatisfactionLevel": 0.71,
+          "LastEvaluation": 0.89,
+          "MonthlyHours": 178,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-20",
+          "SatisfactionLevel": 0.26,
+          "LastEvaluation": 0.51,
+          "MonthlyHours": 208,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-21",
+          "SatisfactionLevel": 0.28,
+          "LastEvaluation": 0.52,
+          "MonthlyHours": 226,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-22",
+          "SatisfactionLevel": 0.84,
+          "LastEvaluation": 0.99,
+          "MonthlyHours": 155,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-23",
+          "SatisfactionLevel": 0.8,
+          "LastEvaluation": 0.7,
+          "MonthlyHours": 145,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 1,
+          "Left": 0
+        },
+        {
+          "id": "h-24",
+          "SatisfactionLevel": 0.12,
+          "LastEvaluation": 0.43,
+          "MonthlyHours": 279,
+          "YearsWithCompany": 2,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-25",
+          "SatisfactionLevel": 0.46,
+          "LastEvaluation": 0.6,
+          "MonthlyHours": 136,
+          "YearsWithCompany": 10,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-26",
+          "SatisfactionLevel": 0.33,
+          "LastEvaluation": 0.77,
+          "MonthlyHours": 152,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-27",
+          "SatisfactionLevel": 0.85,
+          "LastEvaluation": 0.64,
+          "MonthlyHours": 173,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-28",
+          "SatisfactionLevel": 0.54,
+          "LastEvaluation": 1,
+          "MonthlyHours": 259,
+          "YearsWithCompany": 7,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-29",
+          "SatisfactionLevel": 0.86,
+          "LastEvaluation": 0.49,
+          "MonthlyHours": 228,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-30",
+          "SatisfactionLevel": 0.35,
+          "LastEvaluation": 0.79,
+          "MonthlyHours": 129,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-31",
+          "SatisfactionLevel": 0.43,
+          "LastEvaluation": 0.91,
+          "MonthlyHours": 164,
+          "YearsWithCompany": 10,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-32",
+          "SatisfactionLevel": 0.66,
+          "LastEvaluation": 0.64,
+          "MonthlyHours": 262,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-33",
+          "SatisfactionLevel": 0.64,
+          "LastEvaluation": 0.55,
+          "MonthlyHours": 232,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-34",
+          "SatisfactionLevel": 0.96,
+          "LastEvaluation": 0.48,
+          "MonthlyHours": 274,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-35",
+          "SatisfactionLevel": 0.83,
+          "LastEvaluation": 0.98,
+          "MonthlyHours": 147,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-36",
+          "SatisfactionLevel": 0.38,
+          "LastEvaluation": 0.8,
+          "MonthlyHours": 157,
+          "YearsWithCompany": 2,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-37",
+          "SatisfactionLevel": 0.5,
+          "LastEvaluation": 0.5,
+          "MonthlyHours": 277,
+          "YearsWithCompany": 8,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-38",
+          "SatisfactionLevel": 0.6,
+          "LastEvaluation": 0.52,
+          "MonthlyHours": 246,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-39",
+          "SatisfactionLevel": 0.88,
+          "LastEvaluation": 0.47,
+          "MonthlyHours": 130,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-40",
+          "SatisfactionLevel": 0.39,
+          "LastEvaluation": 0.47,
+          "MonthlyHours": 136,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-41",
+          "SatisfactionLevel": 0.87,
+          "LastEvaluation": 0.54,
+          "MonthlyHours": 147,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-42",
+          "SatisfactionLevel": 0.55,
+          "LastEvaluation": 0.91,
+          "MonthlyHours": 293,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-43",
+          "SatisfactionLevel": 0.5,
+          "LastEvaluation": 0.92,
+          "MonthlyHours": 283,
+          "YearsWithCompany": 10,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-44",
+          "SatisfactionLevel": 0.71,
+          "LastEvaluation": 0.84,
+          "MonthlyHours": 214,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-45",
+          "SatisfactionLevel": 0.45,
+          "LastEvaluation": 0.5,
+          "MonthlyHours": 125,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-46",
+          "SatisfactionLevel": 0.39,
+          "LastEvaluation": 0.95,
+          "MonthlyHours": 262,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-47",
+          "SatisfactionLevel": 0.95,
+          "LastEvaluation": 0.87,
+          "MonthlyHours": 189,
+          "YearsWithCompany": 10,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-48",
+          "SatisfactionLevel": 0.82,
+          "LastEvaluation": 0.67,
+          "MonthlyHours": 230,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-49",
+          "SatisfactionLevel": 0.37,
+          "LastEvaluation": 0.61,
+          "MonthlyHours": 284,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 1,
+          "Left": 0
+        },
+        {
+          "id": "h-50",
+          "SatisfactionLevel": 0.26,
+          "LastEvaluation": 0.42,
+          "MonthlyHours": 179,
+          "YearsWithCompany": 10,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-51",
+          "SatisfactionLevel": 0.39,
+          "LastEvaluation": 0.72,
+          "MonthlyHours": 227,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-52",
+          "SatisfactionLevel": 0.13,
+          "LastEvaluation": 0.38,
+          "MonthlyHours": 226,
+          "YearsWithCompany": 7,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-53",
+          "SatisfactionLevel": 0.44,
+          "LastEvaluation": 0.43,
+          "MonthlyHours": 175,
+          "YearsWithCompany": 7,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-54",
+          "SatisfactionLevel": 0.73,
+          "LastEvaluation": 0.79,
+          "MonthlyHours": 144,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-55",
+          "SatisfactionLevel": 0.45,
+          "LastEvaluation": 0.61,
+          "MonthlyHours": 179,
+          "YearsWithCompany": 8,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-56",
+          "SatisfactionLevel": 0.36,
+          "LastEvaluation": 0.95,
+          "MonthlyHours": 257,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-57",
+          "SatisfactionLevel": 0.95,
+          "LastEvaluation": 0.5,
+          "MonthlyHours": 152,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-58",
+          "SatisfactionLevel": 0.5,
+          "LastEvaluation": 0.51,
+          "MonthlyHours": 125,
+          "YearsWithCompany": 8,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-59",
+          "SatisfactionLevel": 0.54,
+          "LastEvaluation": 0.61,
+          "MonthlyHours": 132,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-60",
+          "SatisfactionLevel": 0.33,
+          "LastEvaluation": 0.55,
+          "MonthlyHours": 204,
+          "YearsWithCompany": 8,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-61",
+          "SatisfactionLevel": 0.82,
+          "LastEvaluation": 0.42,
+          "MonthlyHours": 161,
+          "YearsWithCompany": 2,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-62",
+          "SatisfactionLevel": 0.52,
+          "LastEvaluation": 0.85,
+          "MonthlyHours": 252,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-63",
+          "SatisfactionLevel": 0.8,
+          "LastEvaluation": 0.54,
+          "MonthlyHours": 261,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-64",
+          "SatisfactionLevel": 0.55,
+          "LastEvaluation": 0.41,
+          "MonthlyHours": 260,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-65",
+          "SatisfactionLevel": 0.55,
+          "LastEvaluation": 0.78,
+          "MonthlyHours": 251,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-66",
+          "SatisfactionLevel": 1,
+          "LastEvaluation": 0.54,
+          "MonthlyHours": 121,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-67",
+          "SatisfactionLevel": 0.58,
+          "LastEvaluation": 0.56,
+          "MonthlyHours": 157,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-68",
+          "SatisfactionLevel": 0.54,
+          "LastEvaluation": 0.97,
+          "MonthlyHours": 223,
+          "YearsWithCompany": 10,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-69",
+          "SatisfactionLevel": 0.53,
+          "LastEvaluation": 0.94,
+          "MonthlyHours": 175,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-70",
+          "SatisfactionLevel": 0.29,
+          "LastEvaluation": 0.98,
+          "MonthlyHours": 181,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-71",
+          "SatisfactionLevel": 0.32,
+          "LastEvaluation": 0.69,
+          "MonthlyHours": 251,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-72",
+          "SatisfactionLevel": 0.82,
+          "LastEvaluation": 0.95,
+          "MonthlyHours": 290,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-73",
+          "SatisfactionLevel": 0.76,
+          "LastEvaluation": 0.88,
+          "MonthlyHours": 268,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-74",
+          "SatisfactionLevel": 0.62,
+          "LastEvaluation": 0.99,
+          "MonthlyHours": 230,
+          "YearsWithCompany": 7,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-75",
+          "SatisfactionLevel": 0.99,
+          "LastEvaluation": 0.96,
+          "MonthlyHours": 135,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-76",
+          "SatisfactionLevel": 0.47,
+          "LastEvaluation": 0.45,
+          "MonthlyHours": 173,
+          "YearsWithCompany": 7,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-77",
+          "SatisfactionLevel": 0.61,
+          "LastEvaluation": 0.47,
+          "MonthlyHours": 216,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-78",
+          "SatisfactionLevel": 0.99,
+          "LastEvaluation": 0.6,
+          "MonthlyHours": 133,
+          "YearsWithCompany": 8,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-79",
+          "SatisfactionLevel": 0.93,
+          "LastEvaluation": 0.72,
+          "MonthlyHours": 161,
+          "YearsWithCompany": 7,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-80",
+          "SatisfactionLevel": 0.17,
+          "LastEvaluation": 0.91,
+          "MonthlyHours": 211,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-81",
+          "SatisfactionLevel": 0.87,
+          "LastEvaluation": 0.78,
+          "MonthlyHours": 179,
+          "YearsWithCompany": 8,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-82",
+          "SatisfactionLevel": 0.17,
+          "LastEvaluation": 0.43,
+          "MonthlyHours": 170,
+          "YearsWithCompany": 8,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-83",
+          "SatisfactionLevel": 0.67,
+          "LastEvaluation": 0.71,
+          "MonthlyHours": 270,
+          "YearsWithCompany": 6,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-84",
+          "SatisfactionLevel": 0.4,
+          "LastEvaluation": 0.5,
+          "MonthlyHours": 234,
+          "YearsWithCompany": 7,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-85",
+          "SatisfactionLevel": 0.28,
+          "LastEvaluation": 0.77,
+          "MonthlyHours": 181,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-86",
+          "SatisfactionLevel": 0.17,
+          "LastEvaluation": 1,
+          "MonthlyHours": 139,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-87",
+          "SatisfactionLevel": 0.17,
+          "LastEvaluation": 0.73,
+          "MonthlyHours": 211,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-88",
+          "SatisfactionLevel": 0.29,
+          "LastEvaluation": 1,
+          "MonthlyHours": 235,
+          "YearsWithCompany": 4,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-89",
+          "SatisfactionLevel": 0.98,
+          "LastEvaluation": 0.38,
+          "MonthlyHours": 296,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-90",
+          "SatisfactionLevel": 0.17,
+          "LastEvaluation": 0.89,
+          "MonthlyHours": 169,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-91",
+          "SatisfactionLevel": 0.66,
+          "LastEvaluation": 0.38,
+          "MonthlyHours": 262,
+          "YearsWithCompany": 9,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-92",
+          "SatisfactionLevel": 0.31,
+          "LastEvaluation": 0.9,
+          "MonthlyHours": 180,
+          "YearsWithCompany": 2,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-93",
+          "SatisfactionLevel": 0.95,
+          "LastEvaluation": 0.64,
+          "MonthlyHours": 174,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-94",
+          "SatisfactionLevel": 0.82,
+          "LastEvaluation": 0.73,
+          "MonthlyHours": 211,
+          "YearsWithCompany": 5,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        },
+        {
+          "id": "h-95",
+          "SatisfactionLevel": 0.18,
+          "LastEvaluation": 0.59,
+          "MonthlyHours": 257,
+          "YearsWithCompany": 8,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-96",
+          "SatisfactionLevel": 0.33,
+          "LastEvaluation": 0.45,
+          "MonthlyHours": 279,
+          "YearsWithCompany": 10,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-97",
+          "SatisfactionLevel": 0.52,
+          "LastEvaluation": 0.99,
+          "MonthlyHours": 201,
+          "YearsWithCompany": 7,
+          "PromotionLast5Years": 1,
+          "Left": 0
+        },
+        {
+          "id": "h-98",
+          "SatisfactionLevel": 0.79,
+          "LastEvaluation": 0.87,
+          "MonthlyHours": 253,
+          "YearsWithCompany": 3,
+          "PromotionLast5Years": 0,
+          "Left": 1
+        },
+        {
+          "id": "h-99",
+          "SatisfactionLevel": 0.15,
+          "LastEvaluation": 0.74,
+          "MonthlyHours": 122,
+          "YearsWithCompany": 2,
+          "PromotionLast5Years": 0,
+          "Left": 0
+        }
+      ],
+      "createdAt": "2026-06-11T04:44:39.922Z",
+      "uploadedBy": "system"
+    }
+  ],
+  "models": [
+    {
+      "id": "m-390dk6h4o",
+      "name": "Housing Credit Loan Risk (LOGISTIC REGRESSION)",
+      "type": "logistic_regression",
+      "datasetId": "loan-risk-template",
+      "targetColumn": "Approved",
+      "selectedFeatures": [
+        "Income",
+        "CreditScore",
+        "DebtToIncomeRatio",
+        "EmploymentYears",
+        "LoanAmount"
+      ],
+      "metrics": {
+        "accuracy": 0.77,
+        "precision": 1,
+        "recall": 0.65,
+        "f1Score": 0.79,
+        "auc": 0.99,
+        "confusionMatrix": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 7,
+          "tn": 10
+        }
+      },
+      "globalImportance": [
+        {
+          "featureName": "Income",
+          "importanceValue": 38.83
+        },
+        {
+          "featureName": "CreditScore",
+          "importanceValue": 38.83
+        },
+        {
+          "featureName": "EmploymentYears",
+          "importanceValue": 9.71
+        },
+        {
+          "featureName": "LoanAmount",
+          "importanceValue": 9.71
+        },
+        {
+          "featureName": "DebtToIncomeRatio",
+          "importanceValue": 2.91
+        }
+      ],
+      "trainedAt": "2026-06-11T04:53:00.080Z",
+      "modelData": {
+        "featureMeans": {
+          "Income": 145.04,
+          "CreditScore": 657.7333333333333,
+          "DebtToIncomeRatio": 0.4079333333333332,
+          "EmploymentYears": 9.366666666666667,
+          "LoanAmount": 354.53333333333336
+        },
+        "featureStds": {
+          "Income": 57.110989018460074,
+          "CreditScore": 100.72574425416552,
+          "DebtToIncomeRatio": 0.1813883372460558,
+          "EmploymentYears": 5.329686253012982,
+          "LoanAmount": 164.0644453323822
+        },
+        "type": "logistic_regression",
+        "coefList": [
+          1.1292530152079308,
+          1.2239937666103509,
+          -0.782115234721358,
+          1.1380716604697223,
+          0.1737733517873094
+        ],
+        "intercept": -0.3856686581934037,
+        "coefficients": {
+          "Income": 1.13,
+          "CreditScore": 1.22,
+          "DebtToIncomeRatio": -0.78,
+          "EmploymentYears": 1.14,
+          "LoanAmount": 0.17
+        }
+      }
+    }
+  ],
+  "predictions": [],
+  "reports": [],
+  "chatHistory": []
+}
